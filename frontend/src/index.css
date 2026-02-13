@@ -1,0 +1,140 @@
+/*
+ * Global Styles — Aakar Group
+ * ────────────────────────────
+ * "Luxury Magazine" Design System
+ *
+ * STRICT COLOR RULES ENFORCED:
+ *   ✗ NO #FFFFFF — use cream (#F5F2ED) or cream-50 (#FAF8F5)
+ *   ✗ NO #000000 — use charcoal (#1A1C1E) or slate-900 (#141719)
+ *
+ * Every surface, text, and shadow uses the warm palette to create
+ * a cohesive, paper-like reading experience.
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Smooth scroll for anchor navigation */
+  html {
+    scroll-behavior: smooth;
+    /* Prevent horizontal overflow from parallax elements */
+    overflow-x: hidden;
+  }
+
+  /* Base body — warm cream canvas, deep charcoal text */
+  body {
+    background-color: #f5f2ed;
+    color: #1a1c1e;
+  }
+
+  /* Selection — muted gold highlight on cream */
+  ::selection {
+    background-color: rgba(197, 160, 89, 0.3);
+    color: #1a1c1e;
+  }
+
+  /* Scrollbar — ultra-minimal, on-brand */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f5f2ed;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d5cabb;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c5a059;
+  }
+
+  /* Anchor scroll offset for fixed navbar */
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer components {
+  /* ── Glassmorphism — warm cream tinted (NOT pure white) ── */
+  .glass {
+    background: rgba(245, 242, 237, 0.72);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(226, 218, 208, 0.4);
+  }
+  .glass-dark {
+    background: rgba(20, 23, 25, 0.65);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(245, 242, 237, 0.08);
+  }
+
+  /* ── Skeleton loader shimmer (warm tones) ─────────────── */
+  .skeleton {
+    @apply animate-shimmer rounded bg-gradient-to-r from-sand-light via-cream-200 to-sand-light;
+    background-size: 200% 100%;
+  }
+
+  /* ── Section container — consistent horizontal padding ── */
+  .section-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* ── Magnetic Button base (used by MagneticButton component) */
+  .magnetic-btn {
+    @apply relative overflow-hidden;
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  /* ── Blur-up image loading effect ──────────────────────── */
+  .img-blur-up {
+    filter: blur(20px);
+    transition: filter 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .img-blur-up.loaded {
+    filter: blur(0);
+  }
+
+  /* ── Parallax container ────────────────────────────────── */
+  .parallax-container {
+    will-change: transform;
+    transform: translateZ(0);
+  }
+}
+
+@layer utilities {
+  /* Text gradient — muted gold shimmer for special headings
+   * Uses the new C5A059 gold anchor color                   */
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(
+      135deg,
+      #8f6f30 0%,
+      #c5a059 40%,
+      #f2ddb0 60%,
+      #c5a059 100%
+    );
+  }
+
+  /* Horizontal rule — warm sand gradient */
+  .divider-gold {
+    @apply h-px w-full;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      #c5a059 50%,
+      transparent 100%
+    );
+  }
+
+  /* Hide scrollbar utility (for horizontal carousels) */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
