@@ -31,8 +31,8 @@ export default function Footer() {
               />
             </Link>
             <p className="text-sm leading-relaxed text-slate-400">
-              Nature Distilled, Modern Luxury. Crafting landmark residences
-              across Navi Mumbai, Nashik &amp; Indore since 2010.
+              Nature Distilled, Modern Luxury. Crafting quality residences
+              across Mumbai &amp; Navi Mumbai since 2003.
             </p>
             <div className="flex gap-3 pt-2">
               {[Instagram, Linkedin, Youtube].map((Icon, i) => (
@@ -80,8 +80,8 @@ export default function Footer() {
             <ul className="space-y-3">
               {[
                 "Kharghar, Navi Mumbai",
-                "Gangapur, Nashik",
-                "Super Corridor, Indore",
+                "Goregaon West, Mumbai",
+                "Thane West",
               ].map((loc) => (
                 <li
                   key={loc}

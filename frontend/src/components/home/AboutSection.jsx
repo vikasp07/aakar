@@ -8,10 +8,10 @@ import { Award, Users, Building, TreePine } from "lucide-react";
  */
 
 const stats = [
-  { icon: Building, value: "15+", label: "Projects Delivered" },
-  { icon: Users, value: "2,500+", label: "Happy Families" },
-  { icon: TreePine, value: "50,000+", label: "Trees Planted" },
-  { icon: Award, value: "14+", label: "Years of Trust" },
+  { icon: Building, value: "12+", label: "Projects Delivered" },
+  { icon: Users, value: "2M+", label: "Sq.Ft. Delivered" },
+  { icon: TreePine, value: "6.5M+", label: "Sq.Ft. Under Development" },
+  { icon: Award, value: "22+", label: "Years of Trust" },
 ];
 
 const containerVariants = {
@@ -41,30 +41,26 @@ export default function AboutSection() {
             </p>
             <h2 className="font-serif text-heading-xl text-charcoal md:text-display-md">
               Building Dreams <br />
-              Since 2012
+              Since 2003
             </h2>
             <div className="divider-gold mt-6 max-w-[80px] opacity-40" />
 
             <p className="mt-8 text-base leading-relaxed text-charcoal-lighter">
-              Aakar Group was born from a simple belief — that homes should be
-              more than concrete structures. They should be sanctuaries where
-              nature meets modern luxury. Every project we undertake is a
-              testament to this philosophy.
+              Aakar Developer (Aakar Group) is a privately-held Mumbai/Navi Mumbai 
+              real estate developer founded in 2003. Over the past two decades, we 
+              have delivered over 2 million sq.ft. of housing and currently have 
+              about 6.5 million sq.ft. under development.
             </p>
             <p className="mt-4 text-base leading-relaxed text-charcoal-lighter">
-              From the lush greenery of Nashik to the vibrant cityscapes of Navi
-              Mumbai and the emerging corridors of Indore, we craft residences
-              that respect the land they stand on. Our commitment to sustainable
-              architecture, transparent dealings, and timely delivery has made
-              us a trusted name among over 2,500 families.
+              Headquartered in Navi Mumbai, we specialize in affordable to mid-segment 
+              apartment projects across Mumbai and Navi Mumbai. Our commitment to 
+              quality construction, transparent dealings, and timely delivery has made 
+              us a trusted name in the region.
             </p>
             <p className="mt-4 text-base leading-relaxed text-charcoal-lighter">
-              Guided by our tagline —{" "}
-              <span className="font-medium italic text-charcoal">
-                "Nature Distilled, Modern Luxury"
-              </span>{" "}
-              — we continue to push the boundaries of what residential living
-              can be.
+              In late 2025, Aakar Developers won a record CIDCO land bid, securing 
+              over 10 acres in Kharghar Sector 23 for ₹2,120 crore — Navi Mumbai's 
+              priciest recent land sale, signaling our continued growth trajectory.
             </p>
 
             {/* Core Values */}

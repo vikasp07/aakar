@@ -20,25 +20,25 @@ const locations = [
     city: "Navi Mumbai",
     tagline: "The New Skyline",
     description:
-      "Premium residences in Kharghar & Panvel — India's fastest-growing planned city.",
+      "Quality residences in Kharghar, Panvel & Taloja — India's fastest-growing planned city.",
     image:
       "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=800&q=80",
-    projects: 2,
+    projects: 4,
   },
   {
-    city: "Nashik",
-    tagline: "Wine Country Living",
+    city: "Mumbai",
+    tagline: "The Heart of Maharashtra",
     description:
-      "Luxury villas amidst vineyards and the serene Sahyadri hills.",
+      "Affordable to mid-segment apartments in Goregaon and Palghar.",
     image:
       "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
     projects: 2,
   },
   {
-    city: "Indore",
-    tagline: "The Smart City",
+    city: "Thane",
+    tagline: "The City of Lakes",
     description:
-      "Contemporary living in India's cleanest city — tech corridor & beyond.",
+      "Well-connected residential projects in Thane West with modern amenities.",
     image:
       "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80",
     projects: 2,

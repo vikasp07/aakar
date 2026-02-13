@@ -27,7 +27,7 @@ const contactInfo = [
   {
     icon: MapPin,
     label: "Head Office",
-    value: "Sector 15, Kharghar, Navi Mumbai — 410210",
+    value: "Kharghar, Navi Mumbai — 410210",
     href: "#",
   },
   {
@@ -39,9 +39,9 @@ const contactInfo = [
 ];
 
 const offices = [
-  { city: "Navi Mumbai", address: "Sector 15, Kharghar" },
-  { city: "Nashik", address: "Gangapur Road, Near Golf Club" },
-  { city: "Indore", address: "Super Corridor, Scheme 78" },
+  { city: "Navi Mumbai", address: "Kharghar, Navi Mumbai" },
+  { city: "Mumbai", address: "Goregaon West, Mumbai" },
+  { city: "Thane", address: "Thane West" },
 ];
 
 export default function ContactSection() {

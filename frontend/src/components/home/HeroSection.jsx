@@ -111,7 +111,7 @@ export default function HeroSection() {
             transition={{ delay: 0.7, duration: 0.6 }}
             className="mx-auto mt-6 max-w-2xl text-lg text-cream-300/80"
           >
-            Premium residences across Navi Mumbai, Nashik &amp; Indore. Crafted
+            Quality residences across Mumbai &amp; Navi Mumbai. Crafted
             for those who see home as a sanctuary.
           </motion.p>
         </div>
